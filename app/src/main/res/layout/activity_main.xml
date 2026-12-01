@@ -5,15 +5,65 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:padding="25dp"
     tools:context=".MainActivity">
 
-    <TextView
+    <EditText
+        android:id="@+id/edtMaQuay"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:hint="Nhap ma quay"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="parent"/>
+    <EditText
+        android:id="@+id/edtTenKhach"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:hint="Nhap ten khach hang"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/edtMaQuay"/>
+    <EditText
+        android:id="@+id/edtSoLuong"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:hint="Nhap so luong"
+        android:layout_marginTop="24dp"
+        app:layout_constraintTop_toBottomOf="@id/edtTenKhach"/>
+
+    <Button
+        android:id="@+id/btnDon"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Them"
+        app:layout_constraintTop_toBottomOf="@id/edtSoLuong"
+        android:layout_marginTop="30dp"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"/>
+    <TextView
+        android:id="@+id/txtDangChon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Chua chon don"
+        android:textSize="16sp"
+        app:layout_constraintTop_toBottomOf="@id/btnDon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvDon"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/txtDangChon"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
 
 </androidx.constraintlayout.widget.ConstraintLayout>
